@@ -1,0 +1,44 @@
+# CODEOWNERS — caminhos que exigem aprovação do Olsen ou do Luccas (pacote-cassia).
+# Com o ruleset "aprovacao-sensivel" (olsen/proteger-repos.sh), PR que toca estes caminhos só mescla com o OK de um dos dois.
+# O resto do repo segue sem aprovação obrigatória (ajuste simples da Cassia entra sozinho).
+# Mesma lista do classificar-mudanca.py. Ajuste por repo se precisar (o caminho de migration varia).
+
+# estrutura do banco
+**/migrations/**            @olsenrodrigo @maia-rj
+**/migration/**             @olsenrodrigo @maia-rj
+**/prisma/**                @olsenrodrigo @maia-rj
+**/drizzle/**               @olsenrodrigo @maia-rj
+**/alembic/**               @olsenrodrigo @maia-rj
+**/schema.prisma           @olsenrodrigo @maia-rj
+**/schema.ts               @olsenrodrigo @maia-rj
+**/schema.sql              @olsenrodrigo @maia-rj
+*.sql                      @olsenrodrigo @maia-rj
+# autenticação e permissão
+**/auth/**                  @olsenrodrigo @maia-rj
+**/middleware*              @olsenrodrigo @maia-rj
+**/permissions/**           @olsenrodrigo @maia-rj
+**/guards/**                @olsenrodrigo @maia-rj
+# pagamento e integrações
+**/payment*/**              @olsenrodrigo @maia-rj
+**/billing/**               @olsenrodrigo @maia-rj
+**/asaas/**                 @olsenrodrigo @maia-rj
+**/webhook*/**              @olsenrodrigo @maia-rj
+**/whatsapp/**              @olsenrodrigo @maia-rj
+# infra, CI, deploy, dependências
+/.github/                   @olsenrodrigo @maia-rj
+Dockerfile*                 @olsenrodrigo @maia-rj
+docker-compose*.yml         @olsenrodrigo @maia-rj
+compose*.yml                @olsenrodrigo @maia-rj
+/infra/                     @olsenrodrigo @maia-rj
+/terraform/                 @olsenrodrigo @maia-rj
+/deploy/                    @olsenrodrigo @maia-rj
+*.tf                        @olsenrodrigo @maia-rj
+package.json                @olsenrodrigo @maia-rj
+package-lock.json           @olsenrodrigo @maia-rj
+pnpm-lock.yaml              @olsenrodrigo @maia-rj
+yarn.lock                   @olsenrodrigo @maia-rj
+requirements*.txt           @olsenrodrigo @maia-rj
+pyproject.toml              @olsenrodrigo @maia-rj
+uv.lock                     @olsenrodrigo @maia-rj
+/.sintetiza/projeto.json    @olsenrodrigo @maia-rj
+.env*                       @olsenrodrigo @maia-rj
